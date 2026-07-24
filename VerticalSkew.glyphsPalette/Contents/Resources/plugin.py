@@ -12,9 +12,10 @@
 ###########################################################################################################
 
 import objc
-from GlyphsApp import *
-from GlyphsApp.plugins import *
-from GlyphsApp import GSBottomLeft, GSCenterLeft, GSTopLeft, GSBottomRight, GSCenterRight, GSTopRight
+from GlyphsApp import Glyphs, GSComponent, GSBottomLeft, GSCenterLeft, GSTopLeft, GSBottomRight, GSCenterRight, GSTopRight
+from GlyphsApp.plugins import PalettePlugin
+from AppKit import NSAffineTransform
+from Foundation import NSPoint, NSZeroPoint
 import math
 
 class VerticalSkew (PalettePlugin):
